@@ -11,6 +11,6 @@
 #### May [18 - 19] 2016
 	5. setup environment for tsakpy on the server
 	6. launching tsakpy on server
-7. create exceptions for tsakpy, generate and send readable error messages on exception.
+    7. create exceptions for tsakpy, generate and send readable error messages on exception.
 #### May 20 2016
 	8. write test cases
